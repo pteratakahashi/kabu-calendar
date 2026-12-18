@@ -2,7 +2,7 @@
  "sources": {
   "jpx": {
    "ok": true,
-   "count": 659
+   "count": 674
   },
   "jquants": {
    "ok": false,
@@ -13,7 +13,7 @@
    "count": 1668
   }
  },
- "updated_at": "2026-12-18T10:17:47+09:00",
+ "updated_at": "2026-12-19T00:53:45+09:00",
  "earnings_count": 4913,
  "stocks_count": 3707,
  "events_count": 627
